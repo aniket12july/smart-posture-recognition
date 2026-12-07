@@ -12,6 +12,10 @@ This was our bachelor thesis project at Presidency University, Bengaluru (Sep 20
 
 Full videos: [input](input/Input1.mp4) and [output](output/Output1.mp4).
 
+### Telegram alert
+
+![Telegram alert](output/telegram_alert.jpg)
+
 ## Why this project
 
 Health kiosks measure parameters such as BMI and blood pressure, and those readings are less reliable when the user stands or sits badly. The system checks posture during measurement and gives the user immediate feedback to correct it.
