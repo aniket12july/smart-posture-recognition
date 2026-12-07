@@ -10,7 +10,7 @@ This was our bachelor thesis project at Presidency University, Bengaluru (Sep 20
 | --- | --- |
 | ![Input frame](input/input_frame.png) | ![Output frame](output/output_frame.png) |
 
-Full videos: [input](input/sample_input.mp4) and [output](output/sample_output.mp4).
+Full videos: [input](input/Input1.mp4) and [output](output/Output1.mp4).
 
 ## Why this project
 
