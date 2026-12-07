@@ -14,7 +14,7 @@ Full videos: [input](input/Input1.mp4) and [output](output/Output1.mp4).
 
 ### Telegram alert
 
-![Telegram alert](output/telegram_alert.jpg)
+<img src="output/telegram_alert.jpg" alt="Telegram alert" width="300">
 
 ## Why this project
 
